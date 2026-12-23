@@ -1,0 +1,11 @@
+CARDSCAN V3.0 - COMPLETE REPLACEMENT PACKAGE
+1. Extract the ZIP on your computer.
+2. Open your existing GitHub repository jdeecode/cardscan-private. Upload/replace the entire contents of the extracted cardscan folder. Preserve index.html at repository root and OCR assets in ocr/.
+3. Remove any old <script src="cardscan-v22.js..."> or <script src="cardscan-v23.js..."> tags from index.html if you manually merge instead of replacing it. V3 already includes its engine.
+4. Commit changes. Wait for GitHub Pages to publish. Open https://jdeecode.github.io/cardscan-private/?v=3.0 and hard refresh. If a shortcut is cached, remove it and add it again after verifying v3.0 on the website.
+5. Scan a card and review the extracted fields. The app processes English first, and performs a secondary Japanese/Korean OCR pass when the English name or company is uncertain. It may miss native-language text when English extraction is confident.
+6. Import VCF and delete the downloaded file if you do not want a second local copy.
+
+TESTS: The bundled text parser was checked against the two user-provided OCR samples. Deepak Thorat and Nilesh Deshmukh are identified. AUTOMAG India Pvt Ltd and Manufacturing Head are identified. The first sample has a fragmented company name; it returns only the visible 'Corporation India Pvt. Ltd' portion, not the missing prefix. Review this manually.
+PRIVACY: No card images or extracted contacts are sent to a server. OCR models are included locally. The VCF file is downloaded to the device. No database, analytics or contact history.
+LIMITATIONS: Not tested on physical phones. Bilingual auto-detection and complex layouts are imperfect. A logo is not separately recognised. Never assume field extraction is error-free.
