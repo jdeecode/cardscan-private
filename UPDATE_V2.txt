@@ -1,0 +1,6 @@
+CARDSCAN V2 - ENGLISH, JAPANESE AND KOREAN
+Upload the changed index.html and sw.js files, plus ocr/lang/jpn.traineddata.gz and ocr/lang/kor.traineddata.gz to the SAME paths in your existing GitHub repository. The other files can stay as they are.
+GitHub web interface: repository > Add file > Upload files. Drag the files with their folder structure; commit changes. If replacing an existing file using the web uploader fails, use the GitHub web editor to delete the old file before uploading the new one, preserving its path.
+Alternatively, replace all files from this ZIP in the repository, preserving the folder structure. Wait for GitHub Pages to redeploy, then reload the page or close and reopen the home-screen shortcut. Clear website data if the old version persists.
+Choose English + Japanese or English + Korean for mixed-language cards. The first scan may take longer due to local language models. Review names carefully: bilingual layout recognition and name/company classification remain heuristic. Native-script fields are stored in the contact's Notes field for compatibility.
+PRIVACY: no images or extracted contacts uploaded; OCR runs in your browser. The exported VCF remains on your device until removed.
