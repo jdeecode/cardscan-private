@@ -1,0 +1,4 @@
+CardScan v2.1 - JdeeCodes branding and home screen icon.
+Upload these updated files to the same paths in your existing GitHub repository: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, apple-touch-icon.png, favicon.png.
+No need to upload OCR files again if v2 is already installed. If you are still on v1, upload all files from this ZIP including OCR language models.
+Commit changes and wait for GitHub Pages. Refresh the website. On Android and iPhone, remove the old home-screen shortcut and add it again to ensure the new icon appears.

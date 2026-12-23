@@ -1,1 +1,24 @@
-{"name":"CardScan Private Visiting Card Scanner","short_name":"CardScan","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f7f5","theme_color":"#123c40","description":"Scan cards locally and export contacts without storing card images"}
+{
+  "name": "CardScan Private Visiting Card Scanner",
+  "short_name": "CardScan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#123c40",
+  "description": "Scan cards locally and export contacts without storing card images",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
